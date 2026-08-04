@@ -1,4 +1,4 @@
-# 🧠 NLP Elective Class
+# NLP Elective Class
 
 A collection of lecture materials, assignments, notebooks, and datasets from the **Natural Language Processing (NLP) Elective** course.
 
@@ -25,7 +25,7 @@ Each class folder contains notebooks, code, and learning materials covered durin
 
 ---
 
-## 📖 Topics Covered
+##  Topics Covered
 
 - Introduction to Natural Language Processing
 - Text Preprocessing
@@ -57,7 +57,7 @@ Each class folder contains notebooks, code, and learning materials covered durin
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 This repository includes:
 
@@ -67,7 +67,7 @@ The dataset is used for text classification and sentiment analysis experiments.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -95,7 +95,7 @@ jupyter notebook
 
 ---
 
-## 📚 Learning Objectives
+## Learning Objectives
 
 After completing these notebooks, you will be able to:
 
@@ -108,7 +108,7 @@ After completing these notebooks, you will be able to:
 
 ---
 
-## 🎯 Course Resources
+##  Course Resources
 
 The notebooks are organized class-wise for easy navigation and revision.
 
@@ -116,7 +116,7 @@ Each folder contains practical examples and exercises discussed during lectures.
 
 ---
 
-## 🤝 Contributions
+##  Contributions
 
 This repository is intended for educational purposes.
 
@@ -124,13 +124,13 @@ Feel free to fork the repository, improve the notebooks, or add additional NLP e
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Madan Belbase**
 
@@ -138,4 +138,4 @@ This project is licensed under the MIT License.
 
 ---
 
-⭐ If you find this repository helpful, consider giving it a star.
+If you find this repository helpful, consider giving it a star.
